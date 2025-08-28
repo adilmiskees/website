@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Cart - Wireless Headphones</title>
+<style>
+  :root {
+    --bg: #111;
+    --panel: #1a1a1a;
+    --accent: #b64646;
+    --accent-bright: #ff4d4d;
+    --muted: #ccc;
+  }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: #fff;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+  }
+  header {
+    background: var(--accent);
+    padding: 15px 20px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 22px;
+    border-radius: 6px;
+    box-shadow: 0 4px 15px rgba(182, 70, 70, 0.25);
+    margin-bottom: 30px;
+  }
+  .cart-container {
+    max-width: 700px;
+    margin: 0 auto;
+    background: var(--panel);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.6);
+  }
+  .cart-item {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+    align-items: center;
+  }
+  .cart-item img {
+    width: 120px;
+    border-radius: 8px;
+    box-shadow: 0 8px 30px rgba(182,70,70,0.18);
+  }
+  .item-info {
+    flex: 1;
+  }
+  .item-info h2 {
+    margin: 0 0 8px 0;
+    color: var(--accent);
+  }
+  .item-info p {
+    margin: 4px 0;
+    color: var(--muted);
+  }
+  .item-price {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--accent-bright);
+  }
+  .checkout-btn {
+    display: block;
+    width: 100%;
+    background: var(--accent);
+    color: white;
+    padding: 14px;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    margin-top: 20px;
+    transition: background 0.3s ease;
+  }
+  .checkout-btn:hover {
+    background: var(--accent-bright);
+  }
+</style>
+</head>
+<body>
+
+<header>Cart - Wireless Headphones</header>
+
+<div class="cart-container">
+  <div class="cart-item">
+    <img src="headphones.jpeg" alt="Wireless Headphones" />
+    <div class="item-info">
+      <h2>Wireless Headphones</h2>
+      <p>High-Quality Sound with Noise Cancellation</p>
+      <p class="item-price">$150</p>
+    </div>
+  </div>
+
+  <button class="checkout-btn">Proceed to Checkout</button>
+</div>
+
+</body>
+</html>

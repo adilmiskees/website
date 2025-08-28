@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Smart Watch - Velora</title>
+<style>
+  :root{
+    --bg:#111;
+    --panel:#1a1a1a;
+    --accent:#b64646;
+    --accent-bright:#ff4d4d;
+    --muted:#ccc;
+  }
+
+  body{
+    margin:0;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background:var(--bg);
+    color:#fff;
+    padding:20px;
+  }
+
+  header{
+    background:var(--accent);
+    padding:14px 20px;
+    text-align:center;
+    font-weight:700;
+    font-size:20px;
+    border-radius:6px;
+    box-shadow:0 4px 15px rgba(182,70,70,0.25);
+  }
+
+  .container{
+    max-width:980px;
+    margin:28px auto;
+    background:var(--panel);
+    border-radius:10px;
+    padding:22px;
+    box-shadow:0 6px 24px rgba(0,0,0,0.6);
+    display:grid;
+    grid-template-columns: 360px 1fr;
+    gap:20px;
+    align-items:start;
+  }
+
+  .img-wrap{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:10px;
+  }
+
+  .img-wrap img{
+    width:300px;
+    max-width:100%;
+    border-radius:10px;
+    box-shadow:0 8px 30px rgba(182,70,70,0.18);
+  }
+
+  .info h1{
+    margin:0 0 8px 0;
+    color:var(--accent);
+    font-size:26px;
+  }
+
+  .price{
+    color:var(--accent-bright);
+    font-size:22px;
+    margin:8px 0 14px 0;
+    font-weight:700;
+  }
+
+  .specs{
+    background:rgba(255,255,255,0.02);
+    border:1px solid rgba(255,255,255,0.03);
+    padding:14px;
+    border-radius:8px;
+  }
+
+  .specs ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+  }
+
+  .specs li{
+    padding:8px 6px;
+    border-bottom:1px dashed rgba(255,255,255,0.03);
+    color:var(--muted);
+    font-size:15px;
+  }
+
+  .actions{
+    margin-top:16px;
+    display:flex;
+    gap:12px;
+    align-items:center;
+  }
+
+  .btn{
+    background:var(--accent);
+    color:#fff;
+    padding:10px 18px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:600;
+    display:inline-block;
+  }
+
+  .btn:hover{ background:var(--accent-bright); transform:translateY(-2px); }
+
+  .ghost{
+    background:transparent;
+    border:1px solid rgba(255,255,255,0.06);
+    color:var(--muted);
+    padding:9px 14px;
+    border-radius:8px;
+    text-decoration:none;
+    font-size:14px;
+  }
+
+  @media (max-width:820px){
+    .container{ grid-template-columns: 1fr; }
+    .img-wrap img{ width:80%; }
+  }
+</style>
+</head>
+<body>
+
+<header>VELORA — Smart Watch</header>
+
+<div class="container">
+  <div class="img-wrap">
+    <img src="smartwatch.jpeg" alt="Smart Watch">
+  </div>
+
+  <div class="info">
+    <h1>Smart Watch — Health & Fitness Edition</h1>
+    <div class="price">$199</div>
+
+    <p style="color:var(--muted); margin:0 0 14px 0;">
+      Stylish smartwatch with advanced health tracking, fitness modes, and long battery life — perfect for everyday wear.
+    </p>
+
+    <div class="specs">
+      <ul>
+        <li><strong>Display:</strong> 1.6" AMOLED Touchscreen</li>
+        <li><strong>Features:</strong> Heart Rate, SpO₂, Sleep Tracking</li>
+        <li><strong>Modes:</strong> 15+ Sport & Fitness Modes</li>
+        <li><strong>Battery Life:</strong> Up to 10 Days</li>
+        <li><strong>Water Resistance:</strong> 5 ATM</li>
+        <li><strong>Connectivity:</strong> Bluetooth 5.2</li>
+        <li><strong>Compatibility:</strong> Android & iOS</li>
+      </ul>
+    </div>
+
+    <div class="actions">
+      <a class="btn" href="cart15.html">Add to Cart</a>
+      <a class="ghost" href="shop.html">Back to Shop</a>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

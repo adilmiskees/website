@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Cart - Velora</title>
+<style>
+    body { 
+        font-family: Arial, sans-serif; 
+        background: #111; 
+        color: #fff; 
+        margin:0; 
+    }
+
+    header {
+         background: #b64646; 
+         padding: 15px;
+          text-align: center; 
+          font-size: 24px; 
+          font-weight: bold; 
+        }
+
+    .cart-container {
+         max-width: 900px; 
+         margin: 30px auto; 
+         background: #1a1a1a; 
+         padding: 20px; 
+         border-radius: 10px; 
+        }
+
+    .cart-item { 
+        display: flex; 
+        align-items: center; 
+        border-bottom: 1px solid #333; 
+        padding: 15px 0; 
+    }
+
+    .cart-item img { 
+        width: 100px; 
+        border-radius: 8px; 
+        margin-right: 20px; 
+    }
+
+    .cart-item h3 { 
+        margin: 0; 
+        color: #b64646; 
+    }
+
+    .cart-item p { 
+        margin: 5px 0; 
+    }
+
+    .total { font-size: 20px;
+         margin-top: 20px; 
+         text-align: right; 
+         color: #ff4d4d; 
+        }
+
+    button { 
+        background: #b64646; 
+        color: white; 
+        border: none; 
+        padding: 10px 20px; 
+        cursor: pointer; 
+        border-radius: 5px; 
+    }
+
+    button:hover { 
+        background: #ff4d4d; 
+        }
+</style>
+</head>
+<body>
+
+<header>VELORA - Your Cart</header>
+
+<div class="cart-container">
+    <div class="cart-item">
+        <img src="./sweat1_files/10_1763aec6-81a1-4b04-b5ef-def3970bb98a.jpg" alt="Sweatshirt">
+        <div>
+            <h3>Red & Black Classic Sweatshirt</h3>
+            <p>Price: $19.99</p>
+            <p>Quantity: <input type="number" value="1" min="1" style="width:50px;"></p>
+        </div>
+    </div>
+
+    <div class="total">Total: $20.11</div>
+
+    <div style="text-align: right; margin-top: 20px;">
+        <a href="checkout.html"><button>Proceed to Checkout</button></a>
+    </div>
+</div>
+
+</body>
+</html>

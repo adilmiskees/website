@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Cart - Velora</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #111;
+        color: #fff;
+        margin: 0;
+    }
+    header {
+        background: #b64646;
+        padding: 15px;
+        text-align: center;
+        font-size: 24px;
+        font-weight: bold;
+    }
+    .cart-container {
+        max-width: 900px;
+        margin: 30px auto;
+        background: #1a1a1a;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+    }
+    .cart-item {
+        display: flex;
+        align-items: center;
+        border-bottom: 1px solid #333;
+        padding: 15px 0;
+    }
+    .cart-item img {
+        width: 120px;
+        border-radius: 8px;
+        margin-right: 20px;
+        box-shadow: 0 4px 15px rgba(182,70,70,0.4);
+    }
+    .cart-item h3 {
+        margin: 0;
+        color: #b64646;
+    }
+    .cart-item p {
+        margin: 5px 0;
+    }
+    .quantity {
+        width: 60px;
+        padding: 5px;
+        background: #222;
+        color: #fff;
+        border: 1px solid #b64646;
+        border-radius: 5px;
+        text-align: center;
+    }
+    .total {
+        font-size: 20px;
+        margin-top: 20px;
+        text-align: right;
+        color: #ff4d4d;
+    }
+    .btn {
+        background: #b64646;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        cursor: pointer;
+        border-radius: 5px;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+    .btn:hover {
+        background: #ff4d4d;
+    }
+    .btn-checkout {
+        float: right;
+        margin-top: 20px;
+    }
+</style>
+</head>
+<body>
+
+<header>VELORA - Your Cart</header>
+
+<div class="cart-container">
+    <div class="cart-item">
+        <img src="./womenshoes.webp" alt="Women's Elegant Shoes">
+        <div>
+            <h3>Women's Elegant Shoes</h3>
+            <p>Price: RS.4,500</p>
+            <p>Quantity: <input type="number" value="1" min="1" class="quantity"></p>
+        </div>
+    </div>
+
+    <div class="total">Total: RS.4,500</div>
+
+    <a href="checkout.html" class="btn btn-checkout">Proceed to Checkout</a>
+</div>
+
+</body>
+</html>

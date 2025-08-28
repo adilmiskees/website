@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.html">
+    <link rel="stylesheet" href="signup.html">
+    <title>VELORA_BRAND</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #FDF5E6  ;
+           
+        }
+        .top-bar {
+            background-color: black;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 20px;
+            
+            
+        }
+        .logo {
+            font-size: 40px;
+            font-weight: bold;
+            font-family: 'playfair display',serif;
+            font-style: italic;
+            margin-top: 30px;
+            text-transform: uppercase;
+
+        }
+        .nav-links ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+        .nav-links li {
+            margin-left: 20px;
+        }
+        .nav-links a {
+            color: red;
+            text-decoration: none;
+        }
+        .nav-links a:hover {
+            text-decoration: none;
+            color: white;
+            transition: 0.3s;
+            border-radius: 20px;
+            background-color: red;
+            padding: 10px 15px;
+            
+
+        }
+
+        span{
+            color: red;
+        }
+
+        .banner{
+            height: 100vh;
+            width: 100%;
+        }
+        .banner img{
+            width: 100%;
+            height: 50px;
+            object-fit: cover;
+            object-position: top;
+        }
+        .product-grid {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 20px;
+            color: white;
+            
+        }
+        .product {
+            border: 1px solid lightgrey;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 10px;
+            text-align: center;
+            width: 300px;
+            border-radius: 40px;
+            border: 1px solid purple;
+        }
+        .product img {
+            width: 100%;
+            height: 260px;
+            border-radius: 30px;
+        }
+
+        .product h3 {
+            margin: 10px 0;
+            font-size: 24px;
+            color: #E63946  ;
+        }
+
+        .product p {
+            margin: 5px 0;
+            font-size: 18px;
+            color: black;
+        }
+
+        .product .desc {
+            font-size: 16px;
+            color: darkgray;
+        }
+
+        @media (max-width: 768px) {
+            .product-grid {
+                flex-direction: column;
+                align-items: center;
+            }
+            .product {
+                width: 90%;
+            }
+            .top-bar{
+                flex-direction: initial;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .top-bar {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .nav-links ul {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .nav-links li {
+                margin-left: 0;
+                margin-top: 10px;
+            }
+            
+        }
+             .buy-btn {
+             margin-top: 15px;
+             padding: 10px 20px;
+             background-color:black;
+             color: white;
+             border: none;
+             border-radius: 30px;
+             cursor: pointer;
+             font-size: 15px;
+             transition: all 0.3s ease;
+            }
+
+             .buy-btn:hover {
+              background-color: red;
+              color: white;
+              transform:scale(1.05);
+            }
+            .promo-banner{
+                margin-top: 50px;
+                width: 100%;
+                text-align: center;
+            }
+
+            .promo-banner img{
+                width: 100%;
+                max-width: 1200px;
+                height: auto;
+                border-radius: 40px;
+                box-shadow: 30px 30px 30px rgba(0, 0, 0, 0.2) ;
+            }
+
+            .foter{
+                background-color: black;
+            }
+            .foter h4{
+                color: white;
+                font-size: 30px;
+                margin-right: 10px;
+                margin-left: 20px;
+                font-family: 'playfire display' serif ;
+            }
+            .foter a {
+                color: white;
+                list-style-type: none;
+                justify-content: space-between;
+                align-items: center;
+                text-align: center;
+                text-decoration: none;
+                border: 5px;
+                margin-left: 30px;
+                font-size: 18px;
+                gap: 20px;
+            }
+
+            .foter a:hover{
+                background-color: red;
+                color: white;
+                text-decoration: none;
+                border-radius: 29px;
+                font-size: 18px;
+                margin-right: 10px;
+            }
+
+            .foter p{
+                color: lightgrey;
+                font-size: 15px;
+                text-align: center;
+                align-items: center;
+                background-color: black;
+                border-bottom: 0cap;
+
+            }
+
+            .product-grid :hover{
+                box-shadow: 5px 5px 15px rgba(0, 0, 0, 0,1);
+            }
+
+            .product:hover{
+                box-shadow: 15px 15px 20px rgba(0, 0, 0, 0.5);
+            }
+            
+
+
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <body>
+  <div class="top-bar">
+    <div class="logo"> Velora                                   <span>Brand</span></div>
+    <nav class="nav-links">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="About.html" onclick="window.location.herf='about.html'">About</a></li>
+        <li><a href="shop.html" onclick="window.location.herf='shop.html'">Shop</a></li>
+        <li><a href="contactus.html" onclick="window.location.here='contactus.html'">Contact Us</a></li>
+        <li><a href="login.html" onclick="window.location.href='signup.html'">Login </a></li>
+        <li><a href="signup.html"onclick="window.location.href='login.html'"> Sign Up</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="banner">
+    <img src="./velora1.png" alt="velora" style="width: 100%; height: 100vh; object-fit: cover; ">
+    </div>
+
+    <div class="product-grid">
+        <div class="product">
+            <img src="./men'sgraphicshirt.webp" alt="Product 1">
+            <h3>Sweat Shirt</h3>
+            <p>$19.99</p>
+            <p class="desc">Elegant evening wear </p>
+            <a href="product1.html">
+            <button class="buy-btn">Shop Now</button></a>
+        </div>
+        <div class="product">
+            <img src="./jule3piecesladybag.webp" alt="Product 2">
+            <h3>Jule 3 Pieces Lady Bag</h3>
+            <p>$15.99</p>   
+            <p class="desc">Elegant To Wear</p>
+            <a href="ladybag.html">
+            <button class="buy-btn">Shop Now</button></a>
+        </div>
+        <div class="product">
+            <img src="./nabucoliriodress.webp" alt="Product 3">
+            <h3>Nabuco Lirio Dress</h3>
+            <p>$19.99</p>
+            <p class="desc"> Elegant to Wear</p>
+            <a href="product3.html">
+            <button class="buy-btn">Shop Now</button></a>
+        </div>
+        <div class="product">
+            <img src="./shoes1.webp" alt="product 4">
+            <h3>Men's HEYDUDE Shoes</h3>
+            <p>$8.99</p>
+            <p class="desc">Comfortable and Stylish</p>
+            <a href="heydude.html">
+            <button class="buy-btn">Shop Now</button></a>
+        </div>
+        <div class="product">
+            <img src="./ladyshoes1.webp" alt="product 5">
+            <h3>Women's Luxary Tassel Loafer </h3>
+            <p>$7.98</p>
+            <p class="desc">Comfortable and Luxary</p>
+            <a href="tasselloafer.html">
+            <button class="buy-btn">Shop Now</button>
+            </a>
+        </div>
+        <div class="product">
+            <img src="./makupimg.jpg" alt="product 6">
+            <h3>SACE LADY Makeup </h3>
+            <p>$4.77</p>
+            <p class="desc">Oily, Combination,Sensitive, Dry, Normal</p>
+            <a href="sacelady.html">
+            <button class="buy-btn">Shop Now</button>
+            </a>
+        </div>
+        <div class="product">
+            <img src="./jeanes.webp" alt="product 7">
+            <h3>Men's Jeanes </h3>
+            <p>Rs5.900</p>
+            <p class="desc">Elegant To Wear</p>
+            <a href="mensjeans.html">
+            <button class="buy-btn">Shop Now</button>
+            </a>
+        </div>
+        <div class="product">
+            <img src="./summertshirt.webp" alt="product 8">
+            <h3> Summer T-Shirt</h3>
+            <p>Rs4.500</p>
+            <p class="desc">Comfortable and Luxary</p>
+            <a href="sumershirt.html">
+            <button class="buy-btn">Shop Now</button>
+            </a>
+        </div>
+        <div class="product">
+            <img src="./t-shirt.webp" alt="product 9">
+            <h3> T-Shirt</h3>
+            <p>Rs4.000</p>
+            <p class="desc">Elegant To Wear</p>
+            <a href="mentshirt.html">
+            <button class="buy-btn">Shop Now</button>
+            </a>
+        </div>
+        <div class="product">
+            <img src="./downshoulder.webp" alt="product 10">
+            <h3>Men's Drop Shoulder</h3>
+            <p>$5.99</p>
+            <p class="desc">Powerlook Knit Drop-Shoulder</p>
+            <a href="downshoulder.html">
+            <button class="buy-btn">Shop Now</button>
+            </a>
+        </div>
+        <div class="product">
+            <img src="./snekers.jpg" alt="prouct 11">
+            <h3>Men's Fashion Sneker's </h3>
+            <p>Rs5.000</p>
+            <p class="desc">Fashion Snekars For Men's</p>
+            <a href="fashionsneker.html">
+            <button class="buy-btn">Shop Now</button>
+            </a>
+        </div>
+        <div class="product">
+            <img src="./womenshoes.webp" alt="product 12">
+            <h3>Chunky Sole-Footwear Menders For Lady's</h3>
+            <p>Rs4.500</p>
+            <p class="desc">Fashion Snekars For Lady's</p>
+            <a href="womenshoes.html">
+            <button class="buy-btn">Shop Now</button>
+            </a>
+        </div>
+    </div>
+    <div class="promo-banner">
+        <img src="./promobanner.png" alt="promo-benner">
+    </div>
+    
+
+
+    <footer style="background-color: #111; color: #fff; padding: 40px 20px; font-family: Arial, sans-serif;">
+    <div style="max-width: 1100px; margin: auto; display: flex; flex-wrap: wrap; justify-content: space-between;">
+
+        
+        <div style="flex: 1; min-width: 250px; margin-bottom: 20px;">
+            <h2 style="color: #b64646; margin-bottom: 10px; font-size: 26px;">VELORA</h2>
+            <p style="color: #ccc; line-height: 1.6;">Premium fashion for men and women. Trendy, stylish, and comfortable designs just for you.</p>
+        </div>
+
+        
+        <div style="flex: 1; min-width: 200px; margin-bottom: 20px;">
+            <h3 style="color: #b64646; margin-bottom: 10px;">Quick Links</h3>
+            <ul style="list-style: none; padding: 0; margin: 0; line-height: 1.8;">
+                <li><a href="index.html" style="color: #fff; text-decoration: none;">Home</a></li>
+                <li><a href="shop.html" style="color: #fff; text-decoration: none;">Shop</a></li>
+                <li><a href="about.html" style="color: #fff; text-decoration: none;">About Us</a></li>
+                <li><a href="contactus.html" style="color: #fff; text-decoration: none;">Contact</a></li>
+            </ul>
+        </div>
+
+        
+        <div style="flex: 1; min-width: 200px; margin-bottom: 20px;">
+            <h3 style="color: #b64646; margin-bottom: 10px;">Contact Us</h3>
+            <p style="color: #ccc;">📧 <a href="mailto:support@velora.com" style="color: #fff;">support@velora.com</a></p>
+            <p style="color: #ccc;">📞 <a href="tel:+919876543210" style="color: #fff;">+92  70000 0000</a></p>
+            <p style="color: #ccc;">📍 Karachi,Pakistan </p>
+        </div>
+
+        
+        <div style="flex: 1; min-width: 200px; margin-bottom: 20px;">
+            <h3 style="color: #b64646; margin-bottom: 10px;">Follow Us</h3>
+            <p>
+                <a href="#" style="color: #fff; margin-right: 10px; text-decoration: none;">Facebook</a> |
+                <a href="#" style="color: #fff; margin-right: 10px; text-decoration: none;">Instagram</a> |
+                <a href="#" style="color: #fff; text-decoration: none;">Twitter</a>
+            </p>
+        </div>
+    </div>
+
+    <hr style="border: none; height: 1px; background-color: #b64646; margin: 20px 0;">
+    <p style="text-align: center; color: #ccc; font-size: 14px;">© 2025 Velora. All rights reserved.</p>
+</footer>
+
+
+    
+</body>
+
+    
+</body>
+</html>

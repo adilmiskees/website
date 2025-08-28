@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Cart - Velora</title>
+<style>
+  :root{
+    --bg:#111;
+    --panel:#1a1a1a;
+    --accent:#b64646;
+    --accent-bright:#ff4d4d;
+    --muted:#ccc;
+  }
+
+  body{
+    margin:0;
+    font-family: "Segoe UI", sans-serif;
+    background:var(--bg);
+    color:#fff;
+  }
+
+  header{
+    background:var(--accent);
+    padding:15px;
+    text-align:center;
+    font-size:24px;
+    font-weight:bold;
+    box-shadow:0 4px 15px rgba(182,70,70,0.25);
+  }
+
+  .cart-container{
+    max-width:900px;
+    margin:30px auto;
+    background:var(--panel);
+    padding:20px;
+    border-radius:10px;
+  }
+
+  .cart-item{
+    display:flex;
+    align-items:center;
+    border-bottom:1px solid #333;
+    padding:15px 0;
+  }
+
+  .cart-item img{
+    width:120px;
+    border-radius:8px;
+    margin-right:20px;
+    box-shadow:0 6px 15px rgba(182,70,70,0.25);
+  }
+
+  .cart-item h3{
+    margin:0;
+    color:var(--accent);
+  }
+
+  .cart-item p{
+    margin:5px 0;
+    color:var(--muted);
+  }
+
+  input[type=number]{
+    width:60px;
+    padding:4px;
+    border-radius:4px;
+    border:1px solid #333;
+    background:#222;
+    color:#fff;
+    text-align:center;
+  }
+
+  .total{
+    font-size:20px;
+    margin-top:20px;
+    text-align:right;
+    color:var(--accent-bright);
+    font-weight:bold;
+  }
+
+  .btn{
+    background:var(--accent);
+    color:white;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+    border-radius:5px;
+    font-weight:bold;
+    text-decoration:none;
+    display:inline-block;
+  }
+
+  .btn:hover{
+    background:var(--accent-bright);
+  }
+
+  .actions{
+    text-align:right;
+    margin-top:20px;
+  }
+</style>
+</head>
+<body>
+
+<header>VELORA — Your Cart</header>
+
+<div class="cart-container">
+  <div class="cart-item">
+    <img src="laptop3.avif" alt="Gaming Laptop">
+    <div>
+      <h3>Gaming Laptop — HP OMEN 14</h3>
+      <p>Price: $12,00</p>
+      <p>Quantity: <input type="number" value="1" min="1"></p>
+    </div>
+  </div>
+
+  <div class="total">Total: $1200</div>
+
+  <div class="actions">
+    <a class="btn" href="checkout.html">Proceed to Checkout</a>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Your Cart - Velora</title>
+<style>
+  :root {
+    --bg: #111;
+    --panel: #1a1a1a;
+    --accent: #b64646;
+    --accent-bright: #ff4d4d;
+    --muted: #ccc;
+  }
+
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: #fff;
+    padding: 20px;
+  }
+
+  header {
+    background: var(--accent);
+    padding: 15px 20px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 24px;
+    border-radius: 6px;
+    box-shadow: 0 4px 15px rgba(182, 70, 70, 0.25);
+  }
+
+  .cart-container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: var(--panel);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.6);
+  }
+
+  .cart-item {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #333;
+    padding: 15px 0;
+  }
+
+  .cart-item:last-child {
+    border-bottom: none;
+  }
+
+  .cart-item img {
+    width: 120px;
+    border-radius: 10px;
+    margin-right: 20px;
+    box-shadow: 0 4px 15px rgba(182, 70, 70, 0.4);
+  }
+
+  .cart-item-details {
+    flex: 1;
+  }
+
+  .cart-item-details h3 {
+    margin: 0 0 6px 0;
+    color: var(--accent);
+    font-size: 20px;
+  }
+
+  .cart-item-details p {
+    margin: 4px 0;
+    color: var(--muted);
+  }
+
+  .cart-item-details .price {
+    font-weight: 700;
+    color: var(--accent-bright);
+    font-size: 18px;
+  }
+
+  .quantity-input {
+    width: 60px;
+    padding: 6px;
+    border-radius: 6px;
+    border: none;
+    font-size: 16px;
+    text-align: center;
+    margin-left: 20px;
+  }
+
+  .total {
+    font-size: 22px;
+    margin-top: 20px;
+    text-align: right;
+    color: var(--accent-bright);
+    font-weight: 700;
+  }
+
+  .actions {
+    margin-top: 30px;
+    text-align: right;
+  }
+
+  .btn {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+  }
+
+  .btn:hover {
+    background: var(--accent-bright);
+    transform: translateY(-2px);
+  }
+</style>
+</head>
+<body>
+
+<header>VELORA — Your Cart</header>
+
+<div class="cart-container">
+
+  
+  <div class="cart-item">
+    <img src="smartwatch.jpeg" alt="Smart Watch">
+    <div class="cart-item-details">
+      <h3>Smart Watch — Health & Fitness Edition</h3>
+      <p class="price">$199</p>
+      <p>Heart Rate, SpO₂, Sleep Tracking with 10 days battery life</p>
+    </div>
+    <input class="quantity-input" type="number" min="1" value="1" />
+  </div>
+
+  <div class="total">Total: $1399</div>
+
+  <div class="actions">
+    <a href="checkout.html" class="btn">Proceed to Checkout</a>
+  </div>
+</div>
+
+</body>
+</html>

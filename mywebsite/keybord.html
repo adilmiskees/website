@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Keyboard Details</title>
+<style>
+  :root {--bg:#111;--panel:#1a1a1a;--accent:#b64646;--accent-bright:#ff4d4d;--muted:#ccc;}
+  body {margin:0;background:var(--bg);color:#fff;font-family:Segoe UI,Arial;padding:20px;}
+  header {background:var(--accent);padding:15px;text-align:center;font-weight:700;font-size:22px;border-radius:6px;margin-bottom:30px;}
+  .cart-container {max-width:700px;margin:0 auto;background:var(--panel);border-radius:10px;padding:20px;}
+  .cart-item {display:flex;gap:20px;align-items:center;}
+  .cart-item img {width:120px;border-radius:8px;}
+  .item-info {flex:1;}
+  .item-info h2 {margin:0 0 8px;color:var(--accent);}
+  .item-info p {margin:4px 0;color:var(--muted);}
+  .item-price {font-size:20px;font-weight:700;color:var(--accent-bright);}
+  .checkout-btn {display:block;width:100%;background:var(--accent);color:white;padding:14px;font-weight:700;border:none;border-radius:8px;cursor:pointer;font-size:18px;margin-top:20px;}
+  .checkout-btn:hover {background:var(--accent-bright);}
+</style>
+</head>
+<body>
+
+<header id="pageTitle">Keyboard</header>
+
+<div class="cart-container">
+  <div class="cart-item">
+    <img id="pimg" src="./keybord.jpg" alt="">
+    <div class="item-info">
+      <h2 id="pname">Gaming Keybord</h2>
+      <p id="pdesc">High Quality Keybord</p>
+      <p class="item-price" id="pprice"></p>
+    </div>
+  </div>
+<a href="cart19.html">
+  <button class="checkout-btn" id="addToCartBtn">Add To Cart</button>
+</a>
+</div>
+
+
+</body>
+</html>
